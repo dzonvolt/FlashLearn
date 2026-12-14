@@ -52,11 +52,9 @@
 
 ### 📱 Мобильная версия
 
-| 🗂 Наборы | 📝 Каталог | 📊 Итоги | 🖼 Медиатека | ⚙ Опции |
+| Сохранённые Наборы | Каталог наборов | Итоги прохождений | Таблица лидеров | Прохождение набора |
 | :---: | :---: | :---: | :---: | :---: |
-| ![Главный экран](https://placehold.co) | ![Каталог наборов](https://placehold.co) | ![Личная статистика](https://placehold.co) | ![Таблица лидеров](https://placehold.co) | ![Прохождение набора](https://placehold.co) |
-| :---: | :---: | :---: | :---: | :---: |
-| *Список всех доступных и добавленных коллекций* | *Поиск публичных наборов и добавление в профиль* | *Облачная статистика ответов и точности* | *Глобальный рейтинг пользователей системы* | *Интерфейс карточки: вопрос и варианты картинок* |
+| ![Главный экран](https://raw.githubusercontent.com/dzonvolt/FlashLearn/main/screenshots/MySets.png) | ![Каталог наборов](https://raw.githubusercontent.com/dzonvolt/FlashLearn/main/screenshots/Catalog.png) | ![Личная статистика](https://raw.githubusercontent.com/dzonvolt/FlashLearn/main/screenshots/Results.png) | ![Таблица лидеров](https://raw.githubusercontent.com/dzonvolt/FlashLearn/main/screenshots/Leaderboard.png) | ![Прохождение набора](https://raw.githubusercontent.com/dzonvolt/FlashLearn/main/screenshots/Set.png) |
 
 
 ---
