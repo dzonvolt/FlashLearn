@@ -1,0 +1,9 @@
+bcrypt==5.1.0
+fastapi==0.165.2
+httpx==0.29.0
+passlib==1.9.6
+pydantic==2.14.4
+PyJWT==2.15.1
+SQLAlchemy==2.1.10
+sqlmodel==0.0.50
+uvicorn==0.55.0

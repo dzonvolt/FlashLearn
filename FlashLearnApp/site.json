@@ -1,0 +1,10 @@
+{
+  "description": "Enhance your learning with interactive flashcards, allowing users to create, share, and track progress on custom sets while mastering various subjects.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
